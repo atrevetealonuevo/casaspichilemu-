@@ -1,0 +1,29 @@
+{
+  "site_info": {
+    "name": "Casas Pichilemu",
+    "tagline": "Personalizamos tu estadía",
+    "description": "Arrienda, Invierte y Experimenta en la capital del surf chileno",
+    "email": "reservas@casaspichilemu.com",
+    "phone": "+569 51372873",
+    "whatsapp": "56951372873",
+    "website": "www.casaspichilemu.com",
+    "instagram": "@casaspichilemu"
+  },
+  "colors": {
+    "primary": "#4A90E2",
+    "secondary": "#7BB3F0",
+    "accent": "#2E5C8A",
+    "text_dark": "#333333",
+    "text_light": "#666666"
+  },
+  "features": [
+    "Sistema de reservas online",
+    "Integración con Airbnb",
+    "Galería de propiedades",
+    "Booking de experiencias",
+    "Formularios de contacto",
+    "Feed de Instagram",
+    "Optimización SEO",
+    "Diseño responsive"
+  ]
+}

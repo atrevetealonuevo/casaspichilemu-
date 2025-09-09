@@ -1,0 +1,23 @@
+{
+  "name": "casas-pichilemu-website",
+  "version": "1.0.0",
+  "description": "Sitio web oficial de Casas Pichilemu",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "build": "echo 'Build process would go here'",
+    "deploy": "echo 'Deployment process would go here'"
+  },
+  "keywords": [
+    "pichilemu",
+    "surf",
+    "turismo",
+    "chile",
+    "alojamiento"
+  ],
+  "author": "Casas Pichilemu",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casas Pichilemu - Arrienda, Invierte y Experimenta</title>
+    <meta name="description" content="Personalizamos tu estadía en Pichilemu. Arrienda casas, invierte en propiedades y experimenta aventuras únicas en la capital del surf chileno.">
+    <meta name="keywords" content="pichilemu, surf, alojamiento, casas, cabañas, chile, turismo, playa">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.casaspichilemu.com/">
+    <meta property="og:title" content="Casas Pichilemu - Arrienda, Invierte y Experimenta">
+    <meta property="og:description" content="Personalizamos tu estadía en Pichilemu. La capital del surf chileno te espera.">
+    <meta property="og:image" content="https://www.casaspichilemu.com/images/hero-surf.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.casaspichilemu.com/">
+    <meta property="twitter:title" content="Casas Pichilemu - Arrienda, Invierte y Experimenta">
+    <meta property="twitter:description" content="Personalizamos tu estadía en Pichilemu. La capital del surf chileno te espera.">
+    <meta property="twitter:image" content="https://www.casaspichilemu.com/images/hero-surf.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <img src="images/logo.png" alt="Casas Pichilemu" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#arrienda">Arrienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#invierte">Invierte</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experimenta">Experimenta</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#conocenos">Conócenos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-slide active" style="background-image: url('images/hero-surf.jpg')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-center text-white">
+            <div class="container">
+                <h1 class="display-3 fw-bold mb-4">Personalizamos tu estadía</h1>
+                <p class="lead mb-4">Somos comunidad, somos Casas Pichilemu Chile</p>
+                <p class="h5 mb-5">Arrienda • Invierte • Experimenta en la capital del surf chileno</p>
+                <div class="hero-buttons">
+                    <a href="#arrienda" class="btn btn-primary btn-lg me-3">
+                        <i class="fas fa-home me-2"></i>Arrienda
+                    </a>
+                    <a href="#invierte" class="btn btn-outline-light btn-lg me-3">
+                        <i class="fas fa-chart-line me-2"></i>Invierte
+                    </a>
+                    <a href="#experimenta" class="btn btn-outline-light btn-lg">
+                        <i class="fas fa-mountain me-2"></i>Experimenta
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Search -->
+        <div class="quick-search">
+            <div class="container">
+                <div class="search-card">
+                    <form class="row g-3 align-items-end">
+                        <div class="col-md-3">
+                            <label for="checkin" class="form-label">Check-in</label>
+                            <input type="date" class="form-control" id="checkin" required>
+                        </div>
+                        <div class="col-md-3">
+                            <label for="checkout" class="form-label">Check-out</label>
+                            <input type="date" class="form-control" id="checkout" required>
+                        </div>
+                        <div class="col-md-2">
+                            <label for="guests" class="form-label">Huéspedes</label>
+                            <select class="form-select" id="guests" required>
+                                <option value="">Seleccionar</option>
+                                <option value="1">1 huésped</option>
+                                <option value="2">2 huéspedes</option>
+                                <option value="3">3 huéspedes</option>
+                                <option value="4">4 huéspedes</option>
+                                <option value="5">5+ huéspedes</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="pets">
+                                <label class="form-check-label" for="pets">
+                                    <i class="fas fa-paw me-1"></i>Con mascota
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <button type="submit" class="btn btn-primary w-100">
+                                <i class="fas fa-search me-2"></i>Buscar
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Arrienda Section -->
+    <section id="arrienda" class="py-5" style="margin-top: 100px;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Arrienda</h2>
+                <p class="section-subtitle">Encuentra el alojamiento perfecto para tu estadía</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="images/casa-1.jpg" alt="Casa Vista al Mar" class="img-fluid">
+                            <div class="property-badge">Destacada</div>
+                        </div>
+                        <div class="property-content">
+                            <h5>Casa Vista al Mar Premium</h5>
+                            <p class="text-muted">6 huéspedes • 3 dormitorios • 2 baños</p>
+                            <div class="property-price">
+                                <span class="price">$120.000</span>
+                                <span class="period">/ noche</span>
+                            </div>
+                            <div class="property-features">
+                                <span class="feature"><i class="fas fa-wifi"></i>WiFi</span>
+                                <span class="feature"><i class="fas fa-car"></i>Estacionamiento</span>
+                                <span class="feature"><i class="fas fa-hot-tub"></i>Jacuzzi</span>
+                                <span class="feature"><i class="fas fa-water"></i>Vista al mar</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-3" onclick="bookProperty(1)">
+                                <i class="fas fa-calendar me-2"></i>Reservar ahora
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="images/cabaña-1.jpg" alt="Cabaña Familiar" class="img-fluid">
+                            <div class="property-badge">Pet-friendly</div>
+                        </div>
+                        <div class="property-content">
+                            <h5>Cabaña Familiar Los Pinos</h5>
+                            <p class="text-muted">8 huéspedes • 4 dormitorios • 3 baños</p>
+                            <div class="property-price">
+                                <span class="price">$95.000</span>
+                                <span class="period">/ noche</span>
+                            </div>
+                            <div class="property-features">
+                                <span class="feature"><i class="fas fa-paw"></i>Pet-friendly</span>
+                                <span class="feature"><i class="fas fa-fire"></i>Chimenea</span>
+                                <span class="feature"><i class="fas fa-tree"></i>Jardín</span>
+                                <span class="feature"><i class="fas fa-utensils"></i>BBQ</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-3" onclick="bookProperty(2)">
+                                <i class="fas fa-calendar me-2"></i>Reservar ahora
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="images/domo-1.jpg" alt="Domo Glamping" class="img-fluid">
+                            <div class="property-badge">Único</div>
+                        </div>
+                        <div class="property-content">
+                            <h5>Domo Glamping Estrella</h5>
+                            <p class="text-muted">2 huéspedes • 1 dormitorio • 1 baño</p>
+                            <div class="property-price">
+                                <span class="price">$75.000</span>
+                                <span class="period">/ noche</span>
+                            </div>
+                            <div class="property-features">
+                                <span class="feature"><i class="fas fa-eye"></i>Vista 360°</span>
+                                <span class="feature"><i class="fas fa-bed"></i>Cama king</span>
+                                <span class="feature"><i class="fas fa-star"></i>Experiencia única</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-3" onclick="bookProperty(3)">
+                                <i class="fas fa-calendar me-2"></i>Reservar ahora
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="pages/propiedades.html" class="btn btn-outline-primary btn-lg">
+                    <i class="fas fa-home me-2"></i>Ver todas las propiedades
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-item">
+                        <h4>34+</h4>
+                        <p>Casas para arriendo diario</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-item">
+                        <h4>12+</h4>
+                        <p>Propiedades arriendo anual</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-item">
+                        <h4>20+</h4>
+                        <p>Propiedades en venta</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-item">
+                        <h4>2014</h4>
+                        <p>Años de experiencia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Invierte Section -->
+    <section id="invierte" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Invierte</h2>
+                <p class="section-subtitle">Encuentra la propiedad que tanto buscabas</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <div class="investment-card">
+                        <img src="images/venta-1.jpg" alt="Casa en Venta" class="img-fluid">
+                        <div class="investment-content">
+                            <h5>Casa Frente al Mar - Punta de Lobos</h5>
+                            <div class="investment-details">
+                                <span><i class="fas fa-bed"></i>4 dormitorios</span>
+                                <span><i class="fas fa-bath"></i>3 baños</span>
+                                <span><i class="fas fa-ruler-combined"></i>180 m²</span>
+                                <span><i class="fas fa-map-marker-alt"></i>Punta de Lobos</span>
+                            </div>
+                            <div class="investment-price">$280.000.000</div>
+                            <p class="text-muted">Hermosa casa con vista panorámica al océano, perfecta para inversión turística.</p>
+                            <button class="btn btn-primary w-100">
+                                <i class="fas fa-info-circle me-2"></i>Más información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <div class="investment-card">
+                        <img src="images/venta-2.jpg" alt="Terreno en Venta" class="img-fluid">
+                        <div class="investment-content">
+                            <h5>Terreno Premium - Centro Pichilemu</h5>
+                            <div class="investment-details">
+                                <span><i class="fas fa-ruler-combined"></i>500 m²</span>
+                                <span><i class="fas fa-map-marker-alt"></i>Centro</span>
+                                <span><i class="fas fa-building"></i>Comercial</span>
+                                <span><i class="fas fa-check"></i>Escriturado</span>
+                            </div>
+                            <div class="investment-price">$120.000.000</div>
+                            <p class="text-muted">Excelente ubicación para desarrollo comercial o residencial en el corazón de Pichilemu.</p>
+                            <button class="btn btn-primary w-100">
+                                <i class="fas fa-info-circle me-2"></i>Más información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="#contacto" class="btn btn-outline-primary btn-lg">
+                    <i class="fas fa-handshake me-2"></i>Consultar más propiedades
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experimenta Section -->
+    <section id="experimenta" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Experimenta</h2>
+                <p class="section-subtitle">Vive emociones únicas en Pichilemu</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <h5>Clases de Surf</h5>
+                        <p>Aprende a surfear en las mejores olas de Chile con instructores certificados.</p>
+                        <div class="experience-price">Desde $25.000</div>
+                        <button class="btn btn-primary" onclick="bookExperience('surf')">
+                            <i class="fas fa-calendar me-2"></i>Reservar
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-horse"></i>
+                        </div>
+                        <h5>Cabalgatas</h5>
+                        <p>Recorre la costa y valles de Pichilemu a caballo bajo la luna llena.</p>
+                        <div class="experience-price">Desde $35.000</div>
+                        <button class="btn btn-primary" onclick="bookExperience('cabalgata')">
+                            <i class="fas fa-calendar me-2"></i>Reservar
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h5>Masajes</h5>
+                        <p>Relájate con masajes terapéuticos y terapias regenerativas a domicilio.</p>
+                        <div class="experience-price">Desde $30.000</div>
+                        <button class="btn btn-primary" onclick="bookExperience('masaje')">
+                            <i class="fas fa-calendar me-2"></i>Reservar
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h5>Yoga & Bienestar</h5>
+                        <p>Sesiones de yoga personalizadas frente al mar para conectar contigo.</p>
+                        <div class="experience-price">Desde $20.000</div>
+                        <button class="btn btn-primary" onclick="bookExperience('yoga')">
+                            <i class="fas fa-calendar me-2"></i>Reservar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paquetes Especiales -->
+            <div class="row mt-5">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="package-card">
+                        <h5>Paquete Surf & Relax</h5>
+                        <p>2 noches + clases de surf + masaje</p>
+                        <div class="package-price">$180.000</div>
+                        <small>Ahorra 15% vs. servicios individuales</small>
+                        <button class="btn btn-light mt-3">
+                            <i class="fas fa-gift me-2"></i>Reservar paquete
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="package-card">
+                        <h5>Paquete Aventura</h5>
+                        <p>3 noches + surf + cabalgata + kayak</p>
+                        <div class="package-price">$280.000</div>
+                        <small>Ahorra 20% vs. servicios individuales</small>
+                        <button class="btn btn-light mt-3">
+                            <i class="fas fa-gift me-2"></i>Reservar paquete
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="package-card">
+                        <h5>Paquete Romántico</h5>
+                        <p>2 noches + cena + masaje de pareja</p>
+                        <div class="package-price">$220.000</div>
+                        <small>Incluye botella de vino de regalo</small>
+                        <button class="btn btn-light mt-3">
+                            <i class="fas fa-gift me-2"></i>Reservar paquete
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Lo que dicen nuestros huéspedes</h2>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Increíble experiencia en Pichilemu. La casa tenía todo lo necesario y la atención fue excepcional. Definitivamente volveremos."</p>
+                        <div class="testimonial-author">
+                            <strong>María González</strong><br>
+                            <small class="text-muted">Santiago, Chile</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Las clases de surf fueron fantásticas y el instructor muy profesional. La casa frente al mar fue el lugar perfecto para descansar."</p>
+                        <div class="testimonial-author">
+                            <strong>Carlos Mendoza</strong><br>
+                            <small class="text-muted">Valparaíso, Chile</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Servicio personalizado de primera. Nos ayudaron con todo y las recomendaciones fueron perfectas. Pichilemu es mágico."</p>
+                        <div class="testimonial-author">
+                            <strong>Ana Rodríguez</strong><br>
+                            <small class="text-muted">Concepción, Chile</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conócenos Section -->
+    <section id="conocenos" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <h2 class="section-title">Conócenos</h2>
+                    <p class="lead">Desde el 2014 ofrecemos emociones únicas y gratas estadías</p>
+                    <p>Conocemos Pichilemu porque es nuestro hogar. Nuestros servicios van de la mano con un equipo entusiasta de guías locales, trabajando en colectividad para un turismo consciente y transformador.</p>
+                    <p>Estamos centrados en crear experiencias a tu medida con un servicio personalizado y esa calidez de amigo que nos caracteriza.</p>
+
+                    <div class="stats-row mt-4">
+                        <div class="stat-item">
+                            <h4>10+</h4>
+                            <p>Años de experiencia</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>1000+</h4>
+                            <p>Huéspedes felices</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>100%</h4>
+                            <p>Compromiso local</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/team.jpg" alt="Equipo Casas Pichilemu" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Síguenos en Instagram</h2>
+                <p class="section-subtitle">@casaspichilemu</p>
+            </div>
+
+            <div class="instagram-grid">
+                <div class="instagram-item">
+                    <img src="images/insta-1.jpg" alt="Instagram 1" class="img-fluid">
+                </div>
+                <div class="instagram-item">
+                    <img src="images/insta-2.jpg" alt="Instagram 2" class="img-fluid">
+                </div>
+                <div class="instagram-item">
+                    <img src="images/insta-3.jpg" alt="Instagram 3" class="img-fluid">
+                </div>
+                <div class="instagram-item">
+                    <img src="images/insta-4.jpg" alt="Instagram 4" class="img-fluid">
+                </div>
+                <div class="instagram-item">
+                    <img src="images/insta-5.jpg" alt="Instagram 5" class="img-fluid">
+                </div>
+                <div class="instagram-item">
+                    <img src="images/insta-6.jpg" alt="Instagram 6" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="https://instagram.com/casaspichilemu" target="_blank" class="btn btn-outline-primary">
+                    <i class="fab fa-instagram me-2"></i>Seguir en Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-subtitle">¿Listo para vivir la experiencia Pichilemu?</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <div class="contact-form">
+                        <h4 class="mb-4">Envíanos un mensaje</h4>
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Nombre completo</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label">Teléfono</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="service" class="form-label">Servicio de interés</label>
+                                    <select class="form-select" id="service">
+                                        <option value="">Seleccionar</option>
+                                        <option value="arrienda">Arriendo de propiedades</option>
+                                        <option value="venta">Compra de propiedades</option>
+                                        <option value="experiencias">Experiencias</option>
+                                        <option value="paquetes">Paquetes especiales</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Cuéntanos sobre tu viaje ideal..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane me-2"></i>Enviar mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                        <h5>Email</h5>
+                        <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="31435442544347504271525042504241585259585d545c441f525e5c">[email&#160;protected]</a></p>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp fa-2x text-success mb-3"></i>
+                        <h5>WhatsApp</h5>
+                        <p>+569 51372873</p>
+                        <button class="btn btn-success" onclick="openWhatsApp()">
+                            <i class="fab fa-whatsapp me-2"></i>Chatear ahora
+                        </button>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                        <h5>Ubicación</h5>
+                        <p>Pichilemu, Región de O'Higgins<br>Chile</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <img src="images/logo-white.png" alt="Casas Pichilemu" height="50" class="mb-3">
+                    <p>Personalizamos tu estadía en la capital del surf chileno. Somos comunidad, somos Casas Pichilemu Chile.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/casaspichilemu" target="_blank" class="text-white me-3">
+                            <i class="fab fa-instagram fa-lg"></i>
+                        </a>
+                        <a href="https://facebook.com/casaspichilemu" target="_blank" class="text-white me-3">
+                            <i class="fab fa-facebook fa-lg"></i>
+                        </a>
+                        <a href="https://wa.me/56951372873" target="_blank" class="text-white me-3">
+                            <i class="fab fa-whatsapp fa-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Servicios</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#arrienda" class="text-light">Arrienda</a></li>
+                        <li><a href="#invierte" class="text-light">Invierte</a></li>
+                        <li><a href="#experimenta" class="text-light">Experimenta</a></li>
+                        <li><a href="pages/propiedades.html" class="text-light">Propiedades</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Experiencias</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light">Surf</a></li>
+                        <li><a href="#" class="text-light">Cabalgatas</a></li>
+                        <li><a href="#" class="text-light">Masajes</a></li>
+                        <li><a href="#" class="text-light">Yoga</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Información</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#conocenos" class="text-light">Conócenos</a></li>
+                        <li><a href="#contacto" class="text-light">Contacto</a></li>
+                        <li><a href="#" class="text-light">Términos</a></li>
+                        <li><a href="#" class="text-light">Privacidad</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Contacto</h6>
+                    <p><small><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6c1e091f091e1a0d1f2c0f0d1f0d1f1c050f040500090119420f0301">[email&#160;protected]</a></small></p>
+                    <p><small>+569 51372873</small></p>
+                    <p><small>Pichilemu, Chile</small></p>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Casas Pichilemu. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Desarrollado con ❤️ para la comunidad de Pichilemu</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/56951372873?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20Casas%20Pichilemu" 
+       class="whatsapp-float" target="_blank" title="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- Google Analytics (replace with your tracking ID) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_TRACKING_ID');
+    </script>
+</body>
+</html>
